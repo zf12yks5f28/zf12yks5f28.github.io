@@ -1,0 +1,820 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>老卵俱乐部_上海老卵俱乐部门店_老卵俱乐部活动会员</title>
+<meta name="description" content="老卵俱乐部是扎根上海的休闲社交空间，提供门店导航、会员权益、活动日历与品牌故事，带你了解老卵俱乐部的空间、活动与服务。">
+<meta name="keywords" content="老卵俱乐部,上海老卵俱乐部,老卵俱乐部门店,老卵俱乐部活动,老卵俱乐部会员">
+<meta name="author" content="老卵俱乐部">
+<meta property="og:title" content="老卵俱乐部_上海老卵俱乐部门店_老卵俱乐部活动会员">
+<meta property="og:description" content="老卵俱乐部是扎根上海的休闲社交空间，提供门店导航、会员权益、活动日历与品牌故事。">
+<link rel="canonical" href="https://www.laoluanclub.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "老卵俱乐部",
+  "alternateName": "老卵俱乐部上海",
+  "url": "https://www.laoluanclub.example/",
+  "logo": "https://www.laoluanclub.example/logo.png",
+  "description": "老卵俱乐部是扎根上海的休闲社交空间，提供会员权益、活动日历与门店服务。",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "上海",
+    "addressCountry": "CN"
+  },
+  "sameAs": ["https://www.laoluanclub.example/"]
+}
+</script>
+<style>
+:root{
+  --brand:#c2452d;
+  --brand-deep:#8e2c19;
+  --brand-soft:#f6e3dc;
+  --ink:#20242b;
+  --ink-soft:#4b5259;
+  --line:#e2e0da;
+  --bg:#f7f6f3;
+  --card:#ffffff;
+  --accent:#1f5c56;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(28,32,40,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;font-size:16px}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:4px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(247,246,243,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1180px;margin:0 auto;padding:.75rem 1.25rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.logo{
+  font-size:1.32rem;font-weight:800;letter-spacing:.06em;color:var(--brand-deep);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo::before{
+  content:"";width:.62rem;height:1.15rem;background:var(--brand);border-radius:3px;
+  display:inline-block;
+}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;
+  width:44px;height:44px;font-size:1.2rem;color:var(--ink);cursor:pointer;
+}
+.main-nav ul{display:flex;gap:.4rem;align-items:center;flex-wrap:wrap}
+.main-nav a{
+  padding:.5rem .8rem;border-radius:999px;font-size:.95rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;display:inline-block;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep)}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(115deg,#8e2c19 0%,#c2452d 48%,#e07a4d 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 20%,rgba(255,255,255,.22),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{
+  max-width:1180px;margin:0 auto;padding:4.2rem 1.25rem 4.6rem;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;position:relative;z-index:2;
+}
+.hero-tag{
+  display:inline-block;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.4);
+  padding:.28rem .8rem;border-radius:999px;font-size:.82rem;letter-spacing:.08em;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.85rem,4vw,2.85rem);line-height:1.24;font-weight:800;letter-spacing:.01em}
+.hero p.lead{margin-top:1.1rem;font-size:1.02rem;max-width:34em;color:rgba(255,255,255,.92)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.72rem 1.35rem;border-radius:999px;
+  font-size:.95rem;font-weight:600;cursor:pointer;border:1px solid transparent;
+  transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:#fff;color:var(--brand-deep)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(0,0,0,.22)}
+.btn-ghost{border-color:rgba(255,255,255,.65);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.16);transform:translateY(-2px)}
+.hero-card{
+  background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.34);
+  border-radius:var(--radius);padding:1.15rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:10px;aspect-ratio:4/3;object-fit:cover;margin-bottom:.9rem}
+.hero-card dl{display:grid;grid-template-columns:auto 1fr;gap:.35rem .8rem;font-size:.9rem}
+.hero-card dt{color:rgba(255,255,255,.75)}
+.hero-card dd{font-weight:600}
+
+/* section 通用 */
+.section{max-width:1180px;margin:0 auto;padding:4rem 1.25rem}
+.section-head{max-width:44rem;margin-bottom:2.2rem}
+.section-head .kicker{
+  color:var(--brand);font-weight:700;font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;
+}
+.section h2{font-size:clamp(1.4rem,2.6vw,1.95rem);margin:.35rem 0 .7rem;line-height:1.32;font-weight:800}
+.section p.desc{color:var(--ink-soft);font-size:.98rem}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .2s,box-shadow .2s,border-color .2s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#d7b9ad}
+.card figure{margin:0;overflow:hidden}
+.card img{aspect-ratio:16/10;object-fit:cover;transition:transform .45s ease}
+.card:hover img{transform:scale(1.05)}
+.card-body{padding:1.1rem 1.15rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{font-size:1.08rem;font-weight:700;line-height:1.4}
+.card-body p{font-size:.92rem;color:var(--ink-soft)}
+.chips{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:auto}
+.chip{
+  background:var(--brand-soft);color:var(--brand-deep);font-size:.76rem;font-weight:600;
+  padding:.2rem .6rem;border-radius:999px;
+}
+
+/* 数据条 */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem 1.2rem;
+}
+.stat b{display:block;font-size:clamp(1.4rem,3vw,2rem);color:var(--brand-deep);line-height:1.2}
+.stat span{font-size:.86rem;color:var(--ink-soft)}
+
+/* 筛选 + 搜索 */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;margin-bottom:1.6rem}
+.filters{display:flex;flex-wrap:wrap;gap:.5rem}
+.filter-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.42rem .95rem;border-radius:999px;font-size:.86rem;cursor:pointer;transition:.18s;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.filter-btn[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-box{display:flex;gap:.5rem;align-items:center;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.3rem .35rem .3rem .9rem}
+.search-box input{border:0;outline:0;font-size:.9rem;background:transparent;width:11rem;color:var(--ink)}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.42rem .9rem;font-size:.85rem;cursor:pointer;
+  transition:background .18s;
+}
+.search-box button:hover{background:var(--brand-deep)}
+.no-result{color:var(--ink-soft);font-size:.93rem;padding:1rem 0;display:none}
+
+/* 活动列表 / FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 3rem 1rem 1.1rem;font-size:1rem;font-weight:700;
+  color:var(--ink);cursor:pointer;position:relative;font-family:inherit;
+}
+.faq-q::after{
+  content:"+";position:absolute;right:1.1rem;top:50%;transform:translateY(-50%);
+  color:var(--brand);font-size:1.25rem;transition:transform .22s;
+}
+.faq-item.open .faq-q::after{transform:translateY(-50%) rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:22rem;padding-bottom:1rem}
+.faq-a p{font-size:.93rem;color:var(--ink-soft)}
+
+/* 会员权益 */
+.members{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;
+}
+.plan{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;
+  display:flex;flex-direction:column;gap:.8rem;transition:.2s;position:relative;
+}
+.plan:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.plan.featured{border-color:var(--brand);box-shadow:0 10px 26px rgba(194,69,45,.14)}
+.plan .badge{
+  position:absolute;top:-.7rem;left:1.5rem;background:var(--brand);color:#fff;
+  font-size:.72rem;font-weight:700;padding:.2rem .65rem;border-radius:999px;
+}
+.plan h3{font-size:1.12rem}
+.plan .price{font-size:1.7rem;font-weight:800;color:var(--brand-deep);line-height:1.1}
+.plan .price small{font-size:.8rem;color:var(--ink-soft);font-weight:500}
+.plan ul{display:flex;flex-direction:column;gap:.45rem;font-size:.9rem;color:var(--ink-soft)}
+.plan ul li::before{content:"◆";color:var(--brand);font-size:.7rem;margin-right:.45rem}
+
+/* 会员/交互计数 */
+.interact-row{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-top:1rem;
+}
+.act-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.5rem 1rem;font-size:.88rem;cursor:pointer;display:inline-flex;align-items:center;gap:.4rem;
+  transition:all .18s;
+}
+.act-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.act-btn.liked{background:var(--brand-soft);color:var(--brand-deep);border-color:#e3b3a4}
+.act-btn.fav{background:#eef4f3;color:var(--accent);border-color:#b8d3cf}
+
+/* 品牌故事 */
+.story{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.story figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);margin:0}
+.story img{aspect-ratio:4/3;object-fit:cover}
+.story h3{font-size:1.25rem;margin-bottom:.6rem;color:var(--brand-deep)}
+.story p{font-size:.95rem;color:var(--ink-soft);margin-bottom:.9rem}
+
+/* 评论区 */
+.comment-list{display:flex;flex-direction:column;gap:.9rem;margin-top:1.2rem}
+.comment{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:1rem 1.15rem;
+}
+.comment header{display:flex;justify-content:space-between;gap:.6rem;font-size:.86rem;margin-bottom:.35rem}
+.comment b{color:var(--brand-deep)}
+.comment time{color:#8b9098}
+.comment p{font-size:.93rem;color:var(--ink-soft)}
+
+/* footer */
+.site-footer{background:#23282f;color:#c8ced4;padding:3rem 1.25rem 1.6rem;font-size:.9rem}
+.footer-inner{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin-bottom:.8rem}
+.site-footer p{color:#9aa2aa;line-height:1.8}
+.site-footer ul li{padding:.22rem 0}
+.site-footer a{color:#9aa2aa;transition:color .18s}
+.site-footer a:hover{color:#f0a48d}
+.copyright{
+  max-width:1180px;margin:2.2rem auto 0;padding-top:1.2rem;border-top:1px solid #363d45;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;color:#7d858d;font-size:.82rem;
+}
+
+/* 回到顶部 & toast */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;box-shadow:0 8px 20px rgba(194,69,45,.35);
+  opacity:0;visibility:hidden;transition:.25s;z-index:60;
+}
+.to-top.show{opacity:1;visibility:visible}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:#23282f;color:#fff;padding:.72rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;visibility:hidden;transition:.28s;z-index:70;box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem;padding:3rem 1.25rem 3.4rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .members{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .footer-inner{grid-template-columns:1fr 1fr}
+  .story{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  html{font-size:15px}
+  .nav-toggle{display:block}
+  .main-nav{
+    position:absolute;top:100%;left:0;right:0;background:var(--bg);
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    display:none;padding:.6rem 1.25rem 1rem;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;align-items:stretch;gap:.15rem}
+  .main-nav a{display:block;padding:.7rem .6rem;border-radius:8px}
+  .grid-3,.grid-2,.members{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .footer-inner{grid-template-columns:1fr}
+  .section{padding:2.8rem 1.15rem}
+  .search-box input{width:8rem}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .search-box{justify-content:space-between}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top" aria-label="老卵俱乐部首页">老卵俱乐部</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="打开导航菜单">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#venues">门店空间</a></li>
+        <li><a href="#events">活动日历</a></li>
+        <li><a href="#membership">会员权益</a></li>
+        <li><a href="#story">品牌故事</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="hero-inner">
+      <div>
+        <span class="hero-tag">上海 · 休闲社交空间</span>
+        <h1>老卵俱乐部：把会面变成一件值得期待的事</h1>
+        <p class="lead">老卵俱乐部是一处以交流、松弛与好味为核心的品牌空间。我们在上海不同街区设有门店，围绕音乐、桌游、城市漫游与主题派对，持续为会员与访客提供有温度的聚会场景。无论你想找一张能聊到深夜的桌子，还是想认识同频的人，老卵俱乐部都欢迎你推门而入。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#venues">查看门店空间</a>
+          <a class="btn btn-ghost" href="#membership">了解会员权益</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="老卵俱乐部基本信息">
+        <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=800&q=70" alt="老卵俱乐部内温暖的灯光与木质长桌，会员围坐交流" loading="lazy" width="800" height="600">
+        <dl>
+          <dt>每周营业</dt><dd>周二至周日 14:00–24:00</dd>
+          <dt>主力活动</dt><dd>桌游夜 / 黑胶分享 / 换物市集</dd>
+          <dt>会员规模</dt><dd>已超过 8600 位常客</dd>
+          <dt>门店数量</dt><dd>上海 4 家直营空间</dd>
+        </dl>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="section-head">
+      <span class="kicker">About</span>
+      <h2>老卵俱乐部是什么</h2>
+      <p class="desc">老卵俱乐部不是一家只卖饮品的店，而是一套关于「如何好好见面」的完整提案。我们把空间、活动、会员与内容四条线拧在一起，让每一次到访都有明确的理由。</p>
+    </div>
+    <div class="grid grid-3">
+      <article class="card">
+        <figure><img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?auto=format&fit=crop&w=800&q=70" alt="老卵俱乐部吧台区域，调酒师正在为客人准备饮品" loading="lazy" width="800" height="500"></figure>
+        <div class="card-body">
+          <h3>一处不赶人的空间</h3>
+          <p>老卵俱乐部的空间设计遵循「低压力」原则：桌距宽、灯光暖、音量可控。你可以在这里待上三小时而不被催促，也可以只在午后喝一杯就走。</p>
+          <div class="chips"><span class="chip">空间氛围</span><span class="chip">低压力</span></div>
+        </div>
+      </article>
+      <article class="card">
+        <figure><img src="https://images.unsplash.com/photo-1543007630-9710e4a00a20?auto=format&fit=crop&w=800&q=70" alt="老卵俱乐部桌游活动现场，多位参与者正在讨论游戏规则" loading="lazy" width="800" height="500"></figure>
+        <div class="card-body">
+          <h3>每周都有明确主题</h3>
+          <p>从桌游夜到黑胶分享，从城市漫游到旧物交换，老卵俱乐部的活动日历由会员共创。你不必担心「来了不知道干什么」，每周都有新主题等你报名。</p>
+          <div class="chips"><span class="chip">主题日</span><span class="chip">会员共创</span></div>
+        </div>
+      </article>
+      <article class="card">
+        <figure><img src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&fit=crop&w=800&q=70" alt="老卵俱乐部会员在长桌旁举杯交流，气氛轻松" loading="lazy" width="800" height="500"></figure>
+        <div class="card-body">
+          <h3>由熟人网络组成</h3>
+          <p>老卵俱乐部的会员体系强调长期关系。我们记录每位常客的偏好，让你第二次来的时候，就已经不是陌生人了。</p>
+          <div class="chips"><span class="chip">会员体系</span><span class="chip">长期关系</span></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section alt" aria-label="老卵俱乐部数据一览">
+    <div class="stats">
+      <div class="stat"><b>4</b><span>上海直营门店</span></div>
+      <div class="stat"><b>8600+</b><span>老卵俱乐部会员</span></div>
+      <div class="stat"><b>320+</b><span>年度主题活动场次</span></div>
+      <div class="stat"><b>4.8</b><span>访客平均评分（满分5）</span></div>
+    </div>
+  </section>
+
+  <section class="section" id="venues">
+    <div class="section-head">
+      <span class="kicker">Venues</span>
+      <h2>老卵俱乐部门店空间</h2>
+      <p class="desc">四家门店各有性格：有的适合安静长谈，有的适合热闹聚会。下方可按街区与类型筛选，也可以直接搜索门店名称。</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="filters" role="group" aria-label="门店类型筛选">
+        <button class="filter-btn" data-filter="all" aria-pressed="true">全部</button>
+        <button class="filter-btn" data-filter="安静" aria-pressed="false">安静长谈</button>
+        <button class="filter-btn" data-filter="热闹" aria-pressed="false">热闹聚会</button>
+        <button class="filter-btn" data-filter="户外" aria-pressed="false">户外露台</button>
+      </div>
+      <div class="search-box">
+        <label for="venueSearch" class="visually-hidden" style="position:absolute;left:-9999px">搜索门店</label>
+        <input type="search" id="venueSearch" placeholder="搜索门店或街区…" aria-label="搜索门店">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+    </div>
+
+    <div class="grid grid-3" id="venueGrid">
+      <article class="card venue-card" data-type="安静" data-name="愚园路店">
+        <figure><img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=800&q=70" alt="老卵俱乐部愚园路店的安静阅读角，木质书架与单人沙发" loading="lazy" width="800" height="500"></figure>
+        <div class="card-body">
+          <h3>愚园路店 · 安静长谈</h3>
+          <p>藏在老洋房一层的空间，以木质书架和单人沙发为主。适合工作日下午的深度对话，也适合独自带书来坐一下午。</p>
+          <div class="chips"><span class="chip">安静</span><span class="chip">长宁区</span><span class="chip">阅读角</span></div>
+        </div>
+      </article>
+      <article class="card venue-card" data-type="热闹" data-name="长乐路店">
+        <figure><img src="https://images.unsplash.com/photo-1566737236500-c8ac43014a67?auto=format&fit=crop&w=800&q=70" alt="老卵俱乐部长乐路店的舞台区，音响设备与聚光灯" loading="lazy" width="800" height="500"></figure>
+        <div class="card-body">
+          <h3>长乐路店 · 热闹聚会</h3>
+          <p>配备小型舞台与音响，是老卵俱乐部音乐活动的常驻主场。周五与周六的黑胶分享会通常一票难求，建议提前预约。</p>
+          <div class="chips"><span class="chip">热闹</span><span class="chip">徐汇区</span><span class="chip">音乐现场</span></div>
+        </div>
+      </article>
+      <article class="card venue-card" data-type="户外" data-name="武定路店">
+        <figure><img src="https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&fit=crop&w=800&q=70" alt="老卵俱乐部武定路店户外露台，绿植环绕的座位区" loading="lazy" width="800" height="500"></figure>
+        <div class="card-body">
+          <h3>武定路店 · 户外露台</h3>
+          <p>顶层露台主打绿植与微风，春夏季节最受欢迎的座位区。傍晚时段的城市天际线，是老卵俱乐部最常被拍下的画面。</p>
+          <div class="chips"><span class="chip">户外</span><span class="chip">静安区</span><span class="chip">露台</span></div>
+        </div>
+      </article>
+      <article class="card venue-card" data-type="安静" data-name="复兴中路店">
+        <figure><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=800&q=70" alt="老卵俱乐部复兴中路店的长桌与暖色吊灯" loading="lazy" width="800" height="500"></figure>
+        <div class="card-body">
+          <h3>复兴中路店 · 长桌共餐</h3>
+          <p>一张能坐十四人的长桌是这里的主角。周末的共餐活动以家常菜为底，配以会员自带的酒水与故事。</p>
+          <div class="chips"><span class="chip">安静</span><span class="chip">黄浦区</span><span class="chip">共餐</span></div>
+        </div>
+      </article>
+      <article class="card venue-card" data-type="热闹" data-name="斜土路店">
+        <figure><img src="https://images.unsplash.com/photo-1549294413-26f195200c16?auto=format&fit=crop&w=800&q=70" alt="老卵俱乐部斜土路店桌游区域，桌面摆满卡牌与骰子" loading="lazy" width="800" height="500"></figure>
+        <div class="card-body">
+          <h3>斜土路店 · 桌游基地</h3>
+          <p>收纳超过一百款桌游的开放式货架，配有两名义工带教。新手不必担心看不懂规则，老卵俱乐部会安排专人陪跑第一局。</p>
+          <div class="chips"><span class="chip">热闹</span><span class="chip">徐汇区</span><span class="chip">桌游</span></div>
+        </div>
+      </article>
+      <article class="card venue-card" data-type="户外" data-name="杨树浦路店">
+        <figure><img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=800&q=70" alt="老卵俱乐部杨树浦路店临江露台，傍晚时分的江景" loading="lazy" width="800" height="500"></figure>
+        <div class="card-body">
+          <h3>杨树浦路店 · 江畔露台</h3>
+          <p>沿江而设的开阔露台，是城市漫游活动的集合点。每月的夜跑与骑行结束之后，队伍都会回到这里收尾。</p>
+          <div class="chips"><span class="chip">户外</span><span class="chip">杨浦区</span><span class="chip">江景</span></div>
+        </div>
+      </article>
+    </div>
+    <p class="no-result" id="noResult">没有找到匹配的门店，试试其他关键词或切换筛选条件。</p>
+  </section>
+
+  <section class="section alt" id="events">
+    <div class="section-head">
+      <span class="kicker">Events</span>
+      <h2>老卵俱乐部活动日历</h2>
+      <p class="desc">活动是连接人的最短路径。以下为近期计划，报名可通过会员小程序或到店登记。所有活动均对会员优先开放。</p>
+    </div>
+    <div class="grid grid-2">
+      <article class="card">
+        <figure><img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=800&q=70" alt="老卵俱乐部黑胶分享会现场，唱片机与整齐排列的黑胶唱片" loading="lazy" width="800" height="500"></figure>
+        <div class="card-body">
+          <h3>每周五 · 黑胶分享夜</h3>
+          <p>由会员轮值担任「选曲人」，每位带来三张唱片并讲一个故事。形式轻、信息密度高，是认识同频听众最快的方式。</p>
+          <div class="chips"><span class="chip">音乐</span><span class="chip">长乐路店</span></div>
+        </div>
+      </article>
+      <article class="card">
+        <figure><img src="https://images.unsplash.com/photo-1511882150382-421056c89033?auto=format&fit=crop&w=800&q=70" alt="老卵俱乐部桌游夜，参与者围坐打牌的场景" loading="lazy" width="800" height="500"></figure>
+        <div class="card-body">
+          <h3>每周三 · 桌游新手夜</h3>
+          <p>专为第一次接触桌游的朋友准备，规则控制在十分钟内讲清。结束时通常能混熟一整桌，也被不少会员称为「社交破冰场」。</p>
+          <div class="chips"><span class="chip">桌游</span><span class="chip">斜土路店</span></div>
+        </div>
+      </article>
+      <article class="card">
+        <figure><img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=800&q=70" alt="老卵俱乐部城市漫游活动，一群人沿街步行的背影" loading="lazy" width="800" height="500"></figure>
+        <div class="card-body">
+          <h3>每月一次 · 城市漫游</h3>
+          <p>由本地地图爱好者带队，路线围绕老建筑、独立书店与街边小馆展开。步行距离控制在五公里以内，节奏不赶。</p>
+          <div class="chips"><span class="chip">城市</span><span class="chip">杨树浦路店</span></div>
+        </div>
+      </article>
+      <article class="card">
+        <figure><img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=800&q=70" alt="老卵俱乐部换物市集，桌面上摆放旧书与手工艺品" loading="lazy" width="800" height="500"></figure>
+        <div class="card-body">
+          <h3>每季一次 · 旧物交换市集</h3>
+          <p>带一件不再需要但仍有故事的物品来，换一件别人的。老卵俱乐部提供长桌与标签纸，交易过程比结果更像重点。</p>
+          <div class="chips"><span class="chip">市集</span><span class="chip">武定路店</span></div>
+        </div>
+      </article>
+    </div>
+    <div class="interact-row">
+      <button class="act-btn" id="likeBtn" type="button" aria-pressed="false">♡ 喜欢这个活动日历 <span id="likeCount">128</span></button>
+      <button class="act-btn" id="favBtn" type="button" aria-pressed="false">☆ 收藏我的场次</button>
+      <button class="act-btn" id="copyBtn" type="button">⧉ 复制活动链接</button>
+    </div>
+  </section>
+
+  <section class="section" id="membership">
+    <div class="section-head">
+      <span class="kicker">Membership</span>
+      <h2>老卵俱乐部会员权益</h2>
+      <p class="desc">会员不是折扣卡，而是一张回到熟人群体的门票。三档方案按使用频率划分，均可随时升级或暂停。</p>
+    </div>
+    <div class="members">
+      <article class="plan">
+        <h3>常客卡</h3>
+        <p class="price">¥298<small> / 年</small></p>
+        <ul>
+          <li>全门店活动优先报名</li>
+          <li>每季度一张饮品礼券</li>
+          <li>会员专属时段入场</li>
+          <li>生日月双倍积分</li>
+        </ul>
+      </article>
+      <article class="plan featured">
+        <span class="badge">最受欢迎</span>
+        <h3>老街坊卡</h3>
+        <p class="price">¥698<small> / 年</small></p>
+        <ul>
+          <li>常客卡全部权益</li>
+          <li>每月一次免费主题活动</li>
+          <li>可带一位朋友同行</li>
+          <li>优先预约露台与长桌</li>
+          <li>季度会员通讯与选曲歌单</li>
+        </ul>
+      </article>
+      <article class="plan">
+        <h3>合伙人卡</h3>
+        <p class="price">¥1680<small> / 年</small></p>
+        <ul>
+          <li>老街坊卡全部权益</li>
+          <li>可发起自组织活动</li>
+          <li>空间独立包场折扣</li>
+          <li>固定义工席位</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section class="section alt" id="story">
+    <div class="section-head">
+      <span class="kicker">Story</span>
+      <h2>老卵俱乐部的品牌故事</h2>
+      <p class="desc">一个空间的名字往往决定了它的气质。「老卵」这个词直接、带点痞气，却也是熟人之间最不设防的称呼。</p>
+    </div>
+    <div class="story">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1508050919630-b135583b29ab?auto=format&fit=crop&w=900&q=70" alt="老卵俱乐部创立初期的小店照片，木门与手写招牌" loading="lazy" width="900" height="675">
+      </figure>
+      <div>
+        <h3>从一个客厅开始</h3>
+        <p>老卵俱乐部最早并不是门店，而是一间朋友家客厅里的固定聚会。参与者轮流带饮品、轮流选音乐，唯一的规定是「不许只刷手机」。这个客厅聚会持续了三年，才慢慢长成了一家真正对外的空间。</p>
+        <p>今天的门店虽然换了地址、扩了规模，但那条最初的约定仍然写在每一家店的墙上。我们希望老卵俱乐部继续做一个不赶人、不端着、能放心说真话的地方。</p>
+        <p>如果你正在寻找一个可以反复回去的社交场所，老卵俱乐部提供了一个不靠熟人介绍也能进入的入口。</p>
+        <div class="interact-row">
+          <button class="act-btn" id="commentToggle" type="button" aria-expanded="false">💬 展开会员留言</button>
+        </div>
+      </div>
+    </div>
+    <div class="comment-list" id="commentList" hidden>
+      <article class="comment">
+        <header><b>陈默</b><time datetime="2026-11-22">2026-11-22</time></header>
+        <p>第一次去老卵俱乐部是被人拖去的桌游夜，结果现在成了固定常客。带教义工很有耐心，新人不会有压力。</p>
+      </article>
+      <article class="comment">
+        <header><b>林小满</b><time datetime="2026-11-09">2026-11-09</time></header>
+        <p>愚园路店的阅读角太舒服了，周末上午几乎没人，可以安安静静改一上午的方案。</p>
+      </article>
+      <article class="comment">
+        <header><b>周予安</b><time datetime="2026-10-28">2026-10-28</time></header>
+        <p>黑胶分享夜的选曲水平超出预期，每次都能听到没接触过的唱片。老卵俱乐部的活动质量确实稳定。</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="section-head">
+      <span class="kicker">FAQ</span>
+      <h2>关于老卵俱乐部的常见问题</h2>
+      <p class="desc">以下问题来自会员咨询与前台记录，点击标题即可展开答案。</p>
+    </div>
+    <div id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">老卵俱乐部需要预约才能到店吗？</button>
+        <div class="faq-a"><p>日常营业时段无需预约，直接到店即可。但主题活动和露台座位建议提前通过会员渠道预约，尤其是周五、周六晚间。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">非会员可以参加老卵俱乐部的活动吗？</button>
+        <div class="faq-a"><p>可以。老卵俱乐部的活动名额先向会员开放，剩余名额面向所有访客。首次参加的朋友可到前台登记，领取一张体验券。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">各门店的营业时间是否一致？</button>
+        <div class="faq-a"><p>基本一致，均为周二至周日。个别门店在节假日会延长营业时间，具体调整会在会员群与门店公告中同步。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">如何申请成为老卵俱乐部的活动发起人？</button>
+        <div class="faq-a"><p>持有合伙人卡的会员可提交活动方案，说明主题、人数与所需场地。通过审核后由空间团队协助安排时间与设备。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">老卵俱乐部接受团体包场吗？</button>
+        <div class="faq-a"><p>接受。包场需提前两周沟通，按门店与时段计价。会员享有优先排期与折扣，团体超过二十人时建议选择斜土路店或长乐路店。</p></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <h4>老卵俱乐部</h4>
+      <p>老卵俱乐部是扎根上海的休闲社交空间，以门店、活动与会员体系连接城市中的同频人群。我们相信见一面比发一百条消息更有用。</p>
+    </div>
+    <div>
+      <h4>快速导航</h4>
+      <ul>
+        <li><a href="#about">关于老卵俱乐部</a></li>
+        <li><a href="#venues">门店空间</a></li>
+        <li><a href="#events">活动日历</a></li>
+        <li><a href="#membership">会员权益</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>门店分布</h4>
+      <ul>
+        <li>长宁区 · 愚园路店</li>
+        <li>徐汇区 · 长乐路店</li>
+        <li>静安区 · 武定路店</li>
+        <li>黄浦区 · 复兴中路店</li>
+        <li>杨浦区 · 杨树浦路店</li>
+      </ul>
+    </div>
+    <div>
+      <h4>联系与咨询</h4>
+      <ul>
+        <li>会员咨询：hello@laoluanclub.example</li>
+        <li>活动合作：events@laoluanclub.example</li>
+        <li>营业时间：周二至周日 14:00–24:00</li>
+        <li>地址：上海市长宁区愚园路 118 号</li>
+      </ul>
+    </div>
+  </div>
+  <div class="copyright">
+    <span>© 2026 老卵俱乐部 · 保留所有权利</span>
+    <span>本站内容用于品牌展示与访客导览</span>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  // 门店筛选 + 搜索
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
+  var venueCards = Array.prototype.slice.call(document.querySelectorAll('.venue-card'));
+  var searchInput = document.getElementById('venueSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var noResult = document.getElementById('noResult');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    venueCards.forEach(function(card){
+      var type = card.getAttribute('data-type');
+      var name = (card.getAttribute('data-name') || '');
+      var text = card.textContent.toLowerCase();
+      var typeOk = (currentFilter === 'all') || (type === currentFilter);
+      var kwOk = !kw || name.toLowerCase().indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var ok = typeOk && kwOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) visible++;
+    });
+    noResult.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      currentFilter = btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    var kw = searchInput.value.trim();
+    if(kw){
+      var visible = venueCards.filter(function(c){ return c.style.display !== 'none'; }).length;
+      showToast(visible ? '找到 ' + visible + ' 家匹配门店' : '没有匹配的门店，请换个关键词');
+    } else {
+      showToast('已显示全部门店');
+    }
+  });
+  searchInput.addEventListener('keyup', function(e){
+    if(e.key === 'Enter'){ applyFilter(); }
+  });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === ''){ applyFilter(); }
+  });
+
+  // 点赞
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  likeBtn.addEventListener('click', function(){
+    var liked = likeBtn.classList.toggle('liked');
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeCount.textContent = parseInt(likeCount.textContent, 10) + (liked ? 1 : -1);
+    likeBtn.firstChild.nodeValue = liked ? '♥ 已喜欢活动日历 ' : '♡ 喜欢这个活动日历 ';
+  });
+
+  // 收藏
+  var favBtn = document.getElementById('favBtn');
+  favBtn.addEventListener('click', function(){
+    var on = favBtn.classList.toggle('fav');
+    favBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    favBtn.textContent = on ? '★ 已收藏场次' : '☆ 收藏我的场次';
+    showToast(on ? '已收藏到你的场次清单' : '已取消收藏');
+  });
+
+  // 复制链接
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = 'https://www.laoluanclub.example/#events';
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('活动链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制');
+    }
+  });
+
+  // 评论展开
+  var commentToggle = document.getElementById('commentToggle');
+  var commentList = document.getElementById('commentList');
+  commentToggle.addEventListener('click', function(){
+    var open = commentList.hasAttribute('hidden');
+    if(open){
+      commentList.removeAttribute('hidden');
+      commentToggle.setAttribute('aria-expanded','true');
+      commentToggle.textContent = '💬 收起会员留言';
+    } else {
+      commentList.setAttribute('hidden','');
+      commentToggle.setAttribute('aria-expanded','false');
+      commentToggle.textContent = '💬 展开会员留言';
+    }
+  });
+
+  // FAQ 折叠
+  Array.prototype.slice.call(document.querySelectorAll('.faq-item')).forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    btn.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
